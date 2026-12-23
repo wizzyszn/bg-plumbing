@@ -1,0 +1,8 @@
+Original BG Plumbing section icon assets
+
+Font Awesome Pro 6.5.2 by @fontawesome - https://fontawesome.com
+License - https://fontawesome.com/license (Commercial License)
+Copyright 2024 Fonticons, Inc.
+
+These fonts reproduce the existing BG Plumbing website icons. Source stylesheet:
+https://cdn.jsdelivr.net/gh/yader316/cdn-font-pro@main/fontawesome-pro-6.5.2-web/css/all.min.css
